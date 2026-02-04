@@ -1,0 +1,106 @@
+@use "variables";
+@use "header";
+@use "home";
+@use "aboutus";
+@use "popularcourses";
+@use "contanct" ;
+@use "footer";
+
+
+
+
+
+*{
+text-decoration: none;
+}
+body{
+background-color: variables.$bg-color;
+color: variables.$text-color;
+font-family: variables.$font-family;
+
+}
+a{
+color: variables.$text-color;
+
+}
+footer {
+  padding: 20px 30px;
+}
+footer .footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem 4rem;
+  margin-bottom: 50px;
+  align-items: start;
+}
+footer .footer-content .box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 10px;
+  align-items: unset;
+}
+footer .footer-content .box h3 {
+  font-size: 20px;
+  font-weight: 600;
+}
+footer .footer-content ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  list-style-type: none;
+  align-items: start;
+}
+footer .footer-content ul a {
+  color: #979797;
+  transition: all 0.5s ease-in-out;
+  display: block;
+}
+footer .footer-content ul a:hover {
+  color: #ffffff;
+  transform: translateX(-5px);
+}
+footer .footer-content .social-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+footer .footer-content .social-links a {
+  background-color: #202020;
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 20px;
+  transition: all 0.5s ease-in-out;
+}
+footer .footer-content .social-links a:hover {
+  background-color: #ffa343;
+  transform: translateX(-5px);
+  color: #000000;
+}
+footer .copyright {
+  text-align: center;
+  font-size: 15px;
+  color: #979797;
+}
+footer .copyright:hover {
+  color: #535353;
+}
+
+* {
+  text-decoration: none;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: "Open Sans", sans-serif;
+}
+
+a {
+  color: #ffffff;
+}/*# sourceMappingURL=style.css.map */
